@@ -27,3 +27,5 @@ Power data entry users can gradually gain access to more of the data pipeline (s
 Git Integration for change management and issue tracking
 
 Business users should know how data is being entered and how it becomes available to them for decisions.
+
+Layers of complexity from concepts and high-level definitions, to data visibility/discovery, to processes/tests, to code(dbt).
