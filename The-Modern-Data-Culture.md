@@ -29,3 +29,9 @@ Git Integration for change management and issue tracking
 Business users should know how data is being entered and how it becomes available to them for decisions.
 
 Layers of complexity from concepts and high-level definitions, to data visibility/discovery, to processes/tests, to code(dbt).
+
+Some links to where I found inspiration:
+- https://github.com/ciejer/tangata_local
+- https://www.youtube.com/watch?v=9gFUmKyqe3w&list=PL0QYlrC86xQnNXXXL7WPRTULbMgh_Sry3&index=62
+- https://www.producthunt.com/posts/selectstar
+- https://humansofdata.atlan.com/2021/12/modern-data-culture-stack/
