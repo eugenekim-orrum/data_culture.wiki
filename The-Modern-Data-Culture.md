@@ -30,9 +30,12 @@ Business users should know how data is being entered and how it becomes availabl
 
 Layers of complexity from concepts and high-level definitions, to data visibility/discovery, to processes/tests, to code(dbt).
 
-Some links to where I found inspiration:
-- https://github.com/ciejer/tangata_local
-- https://www.youtube.com/watch?v=9gFUmKyqe3w&list=PL0QYlrC86xQnNXXXL7WPRTULbMgh_Sry3&index=62
-- https://www.producthunt.com/posts/selectstar
+Shoutout to Prukalpa at Atlan for providing the push towards these thoughts:
 - https://humansofdata.atlan.com/2021/12/modern-data-culture-stack/
 - https://towardsdatascience.com/data-catalog-3-0-modern-metadata-for-the-modern-data-stack-ec621f593dcf
+
+Some other links where I found inspiration:
+- [Tāngata](https://github.com/ciejer/tangata_local)
+- [Chris Jenkins Coalesce 2021 - Sharing the knowledge : Joining dbt and the Business using Tāngata](https://www.youtube.com/watch?v=9gFUmKyqe3w&list=PL0QYlrC86xQnNXXXL7WPRTULbMgh_Sry3&index=62)
+- [Select Star](https://www.producthunt.com/posts/selectstar)
+- [Snowsight](https://docs.snowflake.com/en/user-guide/ui-snowsight-gs.html)
