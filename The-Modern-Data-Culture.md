@@ -35,3 +35,4 @@ Some links to where I found inspiration:
 - https://www.youtube.com/watch?v=9gFUmKyqe3w&list=PL0QYlrC86xQnNXXXL7WPRTULbMgh_Sry3&index=62
 - https://www.producthunt.com/posts/selectstar
 - https://humansofdata.atlan.com/2021/12/modern-data-culture-stack/
+- https://towardsdatascience.com/data-catalog-3-0-modern-metadata-for-the-modern-data-stack-ec621f593dcf
